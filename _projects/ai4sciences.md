@@ -7,7 +7,7 @@ description: "Interdisciplinary collaborations on using AI methods across scient
 image: /assets/img/projects/ai4sciences.png
 start_year: 2020
 end_year: ongoing
-order: 3
+order: 1
 ---
 
 ### Project Overview
