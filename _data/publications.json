@@ -26,7 +26,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": "aichemy"
+    "projectname": [
+      "aichemy",
+      "ai4sciences"
+    ]
   },
   {
     "title": "ToSCA: Total Scattering Conditioned Variational Autoencoder for Atomic Structure Prediction from Pair Distribution Function Data",
@@ -52,7 +55,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": "aichemy"
+    "projectname": [
+      "aichemy",
+      "ai4sciences"
+    ]
   },
   {
     "title": "Sustainable AI in medicine: balancing benefits and environmental costs",
@@ -85,6 +91,33 @@
     "theme_key": "sustainability-of-ai",
     "theme_label": "Sustainability of AI",
     "projectname": null
+  },
+  {
+    "title": "FaroeWRF-500: A Diagnostic Benchmark for Weather Model Failure Analysis over Complex Terrain",
+    "authors": [
+      "Jákup Odssonur Svøðstein",
+      "Knud Simonsen",
+      "Erik B Dam",
+      "Raghavendra Selvan"
+    ],
+    "venue": "Openreview",
+    "year": "2026",
+    "date": "2026-03-01",
+    "link": "https://openreview.net/pdf?id=MzUEyKTLgr",
+    "resources": [
+      {
+        "label": "link",
+        "url": "https://openreview.net/forum?id=MzUEyKTLgr"
+      },
+      {
+        "label": "pdf",
+        "url": "https://openreview.net/pdf?id=MzUEyKTLgr"
+      }
+    ],
+    "type": "from-projects",
+    "theme_key": "ai-for-sciences",
+    "theme_label": "AI for Sciences",
+    "projectname": "ai4sciences"
   },
   {
     "title": "An Empirical Study of the Influence of Adversarial Fine-Tuning on Compressed Neural Networks",
@@ -162,7 +195,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": "aichemy"
+    "projectname": [
+      "aichemy",
+      "ai4sciences"
+    ]
   },
   {
     "title": "Sustainability of large-scale artificial intelligence models in health care",
@@ -404,7 +440,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": [
+      "ai4food",
+      "ai4sciences"
+    ]
   },
   {
     "title": "A Discrepancy-Based Perspective on Dataset Condensation",
@@ -528,7 +567,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "Sustainable AI",
@@ -825,7 +864,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": "aichemy"
+    "projectname": [
+      "aichemy",
+      "ai4sciences"
+    ]
   },
   {
     "title": "A GPU-Accelerated Open-Source Python Package for Calculating Powder Diffraction, Small-Angle-, and Total Scattering with the Debye Scattering Equation",
@@ -854,7 +896,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": "aichemy"
+    "projectname": [
+      "aichemy",
+      "ai4sciences"
+    ]
   },
   {
     "title": "When Can Memorization Improve Fairness?",
@@ -914,7 +959,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "Spinal inhibitory neurons degenerate before motor neurons and excitatory neurons in a mouse model of ALS",
@@ -944,7 +989,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "Measuring and reducing the carbon footprint of fMRI preprocessing in fMRIPrep",
@@ -998,7 +1043,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "BMRS: Bayesian Model Reduction for Structured Pruning",
@@ -1129,7 +1174,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "DeepStruc: Towards structure solution from pair distribution function data using deep generative models",
@@ -1158,7 +1203,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": "aichemy"
+    "projectname": [
+      "aichemy",
+      "ai4sciences"
+    ]
   },
   {
     "title": "Ten recommendations for reducing the carbon footprint of research computing in human neuroimaging",
@@ -1216,7 +1264,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "Machine Learning for Analysis of Experimental Scattering and Spectroscopy Data in Materials Chemistry",
@@ -1243,7 +1291,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": [
+      "aichemy",
+      "ai4sciences"
+    ]
   },
   {
     "title": "Efficient Self-Supervision using Patch-based Contrastive Learning for Histopathology Image Segmentation",
@@ -1510,7 +1561,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": [
+      "aichemy",
+      "ai4sciences"
+    ]
   },
   {
     "title": "Carbon Footprint of Selecting and Training Deep Learning Models for Medical Image Analysis",
@@ -1678,7 +1732,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "Locally orderless tensor networks for classifying two- and three-dimensional medical images",
@@ -1729,7 +1783,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "Detection of foraging behavior from accelerometer data using U-Net type convolutional networks",
@@ -1757,7 +1811,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "Deep ensemble model for segmenting microscopy images in the presence of limited labeled data",
@@ -1976,7 +2030,10 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": "aichemy"
+    "projectname": [
+      "aichemy",
+      "ai4sciences"
+    ]
   },
   {
     "title": "Carbontracker: Tracking and Predicting the Carbon Footprint of Training Deep Learning Models",
@@ -2098,7 +2155,7 @@
     "type": "from-projects",
     "theme_key": "ai-for-sciences",
     "theme_label": "AI for Sciences",
-    "projectname": null
+    "projectname": "ai4sciences"
   },
   {
     "title": "Mean field network based graph refinement with application to airway tree extraction",
