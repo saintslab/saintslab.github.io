@@ -4,7 +4,7 @@ project_slug: ai4sciences
 title: "AI4Sciences"
 status: collab
 description: "Interdisciplinary collaborations on using AI methods across scientific disciplines"
-image: /assets/img/projects/ai4food.png
+image: /assets/img/projects/ai4sciences.png
 start_year: 2020
 end_year: ongoing
 order: 3
